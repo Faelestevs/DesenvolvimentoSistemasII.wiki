@@ -22,30 +22,29 @@ Os principais critérios de qualidade para a construção do software requisitad
 
 ## Casos de Uso de negócio por ator
 
-![image](https://github.com/user-attachments/assets/f10b4caa-f7b5-440b-ba8b-6dd1c8d426c9)
+![image](https://github.com/user-attachments/assets/0b10e929-fc9f-4676-9e33-279943025cc4)
 
 # Casos de Uso
 
-
 ## Mecânico
 
-- Registrar Serviço: Mecânico verifica o carro  do cliente e atualiza o registro com o serviço a ser implementado.
+- Registrar Serviço: Mecânico realiza a inspeção detalhada do veículo e registra no sistema os serviços a serem realizados.
 
-- Visualizar Serviço: Mecânico utiliza o sistema para verificar informações com relação ao serviço.
+- Visualizar Serviço: Mecânico verifica na agenda o serviço a ser realizado naquele momento.
 
 ## Operador
 
-- Cadastrar Veículo: O cliente se encaminha ao Operador que irá fornecer os seus dados pessoais e sobre o veículo que serão cadastrados no sistema pelo Operador.
+- Cadastrar Veículo: O cliente se encaminha ao Operador para fornecer os seus dado pessoais e do veículo, que serão cadastrados no sistema pelo Operador após a confirmação do pagamento.
 
-- Efetuar cobrança: Cliente concorda com o orçamento e o Operador realiza as operações de pagamento devidas.
+- Efetuar cobrança: Operador realiza a cobrança dos serviços requisitados após a concordância do cliente com o orçamento total.
 
-- Cancelar cobrança: Após a discordância do cliente em aceitar os serviços a serem realizados no veículo, o operador irá realizar o cancelamento da venda e escrever a justificativa.
+- Cancelar cobrança: Após a discordância do cliente em aceitar os serviços a serem realizados no veículo, o Operador irá realizar o cancelamento da venda e anotar o motivo do cancelamento.
 
 ## Gerente
 
-- Manejar agenda: Gerente utiliza o sistema para administrar serviços em andamento e obter informações de prazo.
+- Manejar agenda: Gerente faz uso do sistema para modificar a agenda de serviços dos Mecânicos.
 
-- Gerenciar estoque: Gerente utiliza informações do estoque para administrar os recursos da oficina.
+- Verificar estoque: Gerenete consulta os dados de disponibilidade de peças por meio do sistema para auxiliar na realização de pedidos para reposição. 
 
 ## Caso de Uso Crítico
 
@@ -55,7 +54,8 @@ Após o Mecânico repassar por meio sistema os serviços que serão efetuados, o
 
 # Diagrama de Caso de Uso
 
-![Diagrama de Caso de Uso (1)](https://github.com/user-attachments/assets/38c7a536-c118-4f78-9d78-86ff314f9ac8)
+![Diagrama de Caso de Uso](https://github.com/user-attachments/assets/35a9a050-28c7-48e5-b55b-b5ad1894ae5b)
+
 
 
 
