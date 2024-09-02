@@ -50,7 +50,7 @@ Os principais critérios de qualidade para a construção do software requisitad
 
 ### Funcionário efetua uma cobrança 
 
-Após o Mecânico repassar por meio sistema os serviços que serão efetuados, o sistema irá exibir detalhadamente os valores de cada serviço, realizar o cálculo e exibir a soma total na tela ao Operador, que irá repassar as informações ao cliente. Caso o cliente concorde com a oferta, o Operador irá iniciar o processo de pagamento, ele irá selecionar o método de pagamento e realizar a transação, aguardar a confirmação caso necessário (ou devolver troco) e confirmar o pagamento no sistema.
+Após o Mecânico repassar através do sistema os serviços que serão efetuados, será exibido detalhadamente os valores de cada serviço, realizar o cálculo e exibir a soma total na tela ao Operador, que irá repassar as informações ao cliente. Caso o cliente concorde com a oferta, o Operador irá iniciar o processo de pagamento, ele irá selecionar o método de pagamento (Cartão de Débito ou Crédito, Dinheiro ou PIX) e o cliente realiza o pagamento, após a confirmação o Operador confirma o pagamento no sistema.
 
 # Diagrama de Caso de Uso
 
