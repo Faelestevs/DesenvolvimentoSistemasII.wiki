@@ -54,8 +54,7 @@ Após o Mecânico repassar por meio sistema os serviços que serão efetuados, o
 
 # Diagrama de Caso de Uso
 
-![Diagrama de Caso de Uso](https://github.com/user-attachments/assets/35a9a050-28c7-48e5-b55b-b5ad1894ae5b)
-
+![Diagrama de Caso de Uso](https://github.com/user-attachments/assets/10e88cb9-8866-4fdf-8bb9-0cdfb880e2fa)
 
 
 
