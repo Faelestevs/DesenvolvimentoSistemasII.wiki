@@ -22,8 +22,7 @@ Os principais critérios de qualidade para a construção do software requisitad
 
 ## Casos de Uso de negócio por ator
 
-![image](https://github.com/user-attachments/assets/7caf7c5c-c41e-4dcc-a5da-b9bd3aa717b7)
-
+![image](https://github.com/user-attachments/assets/f10b4caa-f7b5-440b-ba8b-6dd1c8d426c9)
 
 # Casos de Uso
 
