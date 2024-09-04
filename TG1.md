@@ -53,10 +53,6 @@ Os principais critérios de qualidade para a construção do software requisitad
 
 ![captura2](https://github.com/user-attachments/assets/934bee68-b76d-498f-ba35-b9b5ea7a802d)
 
-### Funcionário efetua uma cobrança 
-
-Inserir tabela aqui...
-
 # Diagrama de Caso de Uso
 
 ![Diagrama de Caso de Uso - Página 1](https://github.com/user-attachments/assets/3b3a6acd-f5bb-4081-bb89-dc322c3b6941)
