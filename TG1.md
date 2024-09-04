@@ -28,29 +28,30 @@ Os principais critérios de qualidade para a construção do software requisitad
 
 ## Mecânico
 
-- Registrar Serviço: Mecânico realiza a inspeção detalhada do veículo e registra no sistema os serviços a serem realizados.
+- Registrar Serviço: Mecânico seleciona a opção se visualizar a agenda no sistema, que irá exibir na tela os dados referentes aos serviços a serem efetuados e em qual veículo devem ser realizados.
 
-- Visualizar Serviço: Mecânico verifica na agenda o serviço a ser realizado naquele momento.
+- Visualizar Serviço: Mecânico seleciona a opção de visualizar o serviço a ser realizado para obter mais detalhes do que deve realmente ser feito, a peça a ser utilizada, detalhes do veículo e o prazo de entrega do serviço. 
 
 ## Operador
 
-- Cadastrar Veículo: O cliente se encaminha ao Operador para fornecer os seus dado pessoais e do veículo, que serão cadastrados no sistema pelo Operador após a confirmação do pagamento.
+- Cadastrar Veículo: O Operador irá abrir um formulário no sistema para realizar o cadastro do veículo, ele solicita as informações ao cliente e preenche os campos em seguida. Após finalizar o formulário, o sistema irá enviar a ordem de serviço e as informações do cliente ao Sistema de Agenda.
 
-- Efetuar cobrança: Operador realiza a cobrança dos serviços requisitados após a concordância do cliente com o orçamento total.
+- Efetuar cobrança: Após o Mecânico repassar por meio sistema os serviços que serão efetuados, o sistema irá exibir detalhadamente os valores de cada serviço, realizar o cálculo e exibir a soma total na tela ao Operador, que irá repassar as informações ao cliente. Caso o cliente concorde com a oferta, o Operador irá iniciar o processo de pagamento, ele irá selecionar o método de pagamento e realizar a transação, aguardar a confirmação caso necessário (ou devolver troco) e confirmar o pagamento no sistema.
 
-- Cancelar cobrança: Após a discordância do cliente em aceitar os serviços a serem realizados no veículo, o Operador irá realizar o cancelamento da venda e anotar o motivo do cancelamento.
+- Cancelar cobrança: Após a discordância do cliente em realizar o serviço proposto pelos profissionais, o Operador irá efetuar o cancelamento da cobrança por meio do sistema e informar o motivo para a desistência do cliente, esses dados serão armazenados para futuras consultas pelo Gerente.
+
 
 ## Gerente
 
-- Manejar agenda: Gerente faz uso do sistema para modificar a agenda de serviços dos Mecânicos.
+- Manejar agenda: O gerente acessa o sistema de agenda para administrar a agenda de cada Mecânico individualmente, tendo a disposição a capacidade de alterar horários, datas, Mecânico responsável pelo serviço e consultar dados daquela ordem de serviço.
 
-- Verificar estoque: Gerenete consulta os dados de disponibilidade de peças por meio do sistema para auxiliar na realização de pedidos para reposição. 
+- Gerenciar estoque: O Gerente acesso o sistema de estoque, que irá exibir no visor uma tabela detalhada sobre todas peças armazenadas no estoque, dispondo de detalhes sobre a peça como a cor, marca, descrição e quantidade em estoque. 
 
 ## Caso de Uso Crítico
 
 ### Funcionário efetua uma cobrança 
 
-Após o Mecânico repassar através do sistema os serviços que serão efetuados, será exibido detalhadamente os valores de cada serviço, realizar o cálculo e exibir a soma total na tela ao Operador, que irá repassar as informações ao cliente. Caso o cliente concorde com a oferta, o Operador irá iniciar o processo de pagamento, ele irá selecionar o método de pagamento (Cartão de Débito ou Crédito, Dinheiro ou PIX) e o cliente realiza o pagamento, após a confirmação o Operador confirma o pagamento no sistema.
+Inserir tabela aqui...
 
 # Diagrama de Caso de Uso
 
