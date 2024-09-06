@@ -49,7 +49,7 @@ Os principais critérios de qualidade para a construção do software requisitad
 
 ## Caso de Uso Crítico
 
-![captura1](https://github.com/user-attachments/assets/1c7710d3-a4c7-4eca-8eea-6b1d7ce8f5c0)
+![captura1](https://github.com/user-attachments/assets/d95a37c0-11f6-42fd-a22e-581eea603b87)
 
 ![captura2](https://github.com/user-attachments/assets/934bee68-b76d-498f-ba35-b9b5ea7a802d)
 
