@@ -33,6 +33,7 @@ A relação entre Mecânico e Estoque e as interações do Gerente foram introdu
 ## Tela 1 - Mecânico: Opções de operação
 ![image](https://github.com/user-attachments/assets/0a3dc35e-51d9-400d-a8c0-1d189e1c9ca7)
 ## Tela 2 - Mecânico: Adicionar serviço
+Nesta tela o Mecânico terá acesso a lista de veículos a serem reparados, exibindo as características do veículo, informações do dono e os serviços a serem realizados, a cada serviço realizado, ele pode remover da lista ao pressionar o botão concluir.
 ![image](https://github.com/user-attachments/assets/bc53936e-6774-4279-9d74-f82ca181ce90)
 ## Tela 3 - Mecânico: Serviços pendentes naquela data.
 ![image](https://github.com/user-attachments/assets/2b0a0c6f-ce3b-41af-9967-497f4182965c)
