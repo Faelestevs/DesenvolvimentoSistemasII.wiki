@@ -28,12 +28,23 @@ A relação entre Mecânico e Estoque e as interações do Gerente foram introdu
 
 
 ### Link do protótipo no Figma para analisar a navegação:
-## Tela 1 - Operador: Opções de operação
+
+# Mecânico
+## Tela 1 - Mecânico: Opções de operação
 ![image](https://github.com/user-attachments/assets/0a3dc35e-51d9-400d-a8c0-1d189e1c9ca7)
-## Tela 2 - Operador: Adicionar serviço
+## Tela 2 - Mecânico: Adicionar serviço
 ![image](https://github.com/user-attachments/assets/bc53936e-6774-4279-9d74-f82ca181ce90)
-## Tela 3 - Operador: Serviços pendentes naquela data.
+## Tela 3 - Mecânico: Serviços pendentes naquela data.
 ![image](https://github.com/user-attachments/assets/2b0a0c6f-ce3b-41af-9967-497f4182965c)
+
+# Gerente
+## Tela 1 - Gerente: Opções de operação
+![image](https://github.com/user-attachments/assets/1527c15b-9cd8-43b2-85ea-3fc54194f5ba)
+## Tela 2 - Gerente: Agenda de serviços
+![image](https://github.com/user-attachments/assets/0f713ebf-6ca4-40a1-851f-bfd861a1b286)
+## Tela 3 - Gerente: Estoque de produtos e carros
+![image](https://github.com/user-attachments/assets/dc6b6405-9d0e-406b-b69e-dab34a56572c)
+
 
 https://www.figma.com/design/LzmYiOiGaachwI01ZMtpQb/TG2?node-id=0-1&t=DulAmVPFRtYnTejZ-1
 
