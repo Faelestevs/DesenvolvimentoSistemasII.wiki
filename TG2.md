@@ -1,1 +1,28 @@
-# Segunda Entrega
+## Modelo de Domínio
+
+![Diagrama de Dominio](https://github.com/user-attachments/assets/bc22c244-ef3d-4590-a8de-0f5267cc7a6b)
+
+
+## Modelagem de Projeto
+
+![Diagrama de Domínio com contornos](https://github.com/user-attachments/assets/a6f54545-58eb-4671-a310-11ae0e705d41)
+_Diagrama de Domínio com contornos representando os padrões utilzados._
+
+![padroesUsados](https://github.com/user-attachments/assets/b4e200a7-59d9-45ec-96a4-332d3d354291)
+_Padrões utilizados para a modelagem de domínio._
+
+Nas imagens acima podemos comparar os modelos de domínio por meio dos contornos em cores variadas. 
+
+1 - Em azul é demarcado uma padrão que mostra a interação entre dois atores para a realização de uma ação, que no caso descrito é a geração de um "Orçamento" para obter o valor total de vários serviços. 
+
+2 - Em vermelho representa o processo envolvido com o reparo de alguma coisa, que demanda tempo e um profissional para realizar o conserto. No nosso caso é o reparo de um veículo, que é inspecionado por um Mecânico e o mesmo lista os serviços que devem ser realizados. Uma alteração foi realizada com a classe "LogReparo", que decidimos fundir com o "EventoReparo" para formar a "AgendaReparo".
+
+3 - Em verde é representado a ação do Cliente pagar um orçamento que é composto por uma "ListaServicos", o padrão utilizado foi alterado de contexto para se enquadrar melhor ao projeto do Sistema da Oficina Mecânica, enquanto o outro foi utilizado para representar uma compra online. 
+
+A relação entre Mecânico e Estoque e as interações do Gerente foram introduzidas tomando como base os Casos de Uso que foram apresentados na página anterior.
+
+## Prototipação
+
+![Telas](https://github.com/user-attachments/assets/7690e76d-2022-4b91-a8a5-f6e4570ac68e)
+
+
