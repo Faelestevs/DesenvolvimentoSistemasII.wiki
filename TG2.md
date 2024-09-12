@@ -28,5 +28,6 @@ A relação entre Mecânico e Estoque e as interações do Gerente foram introdu
 
 
 ### Link do protótipo no Figma para analisar a navegação:
+
 https://www.figma.com/design/LzmYiOiGaachwI01ZMtpQb/TG2?node-id=0-1&t=DulAmVPFRtYnTejZ-1
 
