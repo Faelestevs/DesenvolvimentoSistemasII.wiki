@@ -56,6 +56,21 @@ Nesta tela o Gerente terá o poder de modificar a data e horário dos serviços 
 Nesta tela o Gerente terá a visão geral dos itens armazenados em seu estoque, essa tela também apresenta uma ferramenta de filtros para oferecer uma melhor pesquisa.
 ![image](https://github.com/user-attachments/assets/dc6b6405-9d0e-406b-b69e-dab34a56572c)
 
+# Operador
+
+## Tela 1 - Operador: Opções de operação
+Esta é a tela inicial que será exibida ao operador.
+![image](https://github.com/user-attachments/assets/5d9280c7-72fc-4c9e-af7b-e2128f1a34f2)
+
+## Tela 2 - Operador: Pagamento
+Nesta tela é exibido o resumo dos serviços a serem realizados, contando também com a quantidade de cada um, valor unitário e valor total a ser pago. O Operador poderá selecionar o método de pagamento de acordo com o escolhido pelo cliente.
+![image](https://github.com/user-attachments/assets/2583edb9-1c1b-4e50-94a7-960868975dec)
+
+## Tela 3 - Operador: Cadastrar Veículo
+Nesta tela é exibido o formulário para o Operador preencher com os dados do cliente e do veículo a ser reparado.
+![image](https://github.com/user-attachments/assets/8a50c624-7f75-4d72-b772-2323293c2cec)
+
+
 
 
 
