@@ -28,24 +28,34 @@ A relação entre Mecânico e Estoque e as interações do Gerente foram introdu
 
 
 ### Link do protótipo no Figma para analisar a navegação:
+https://www.figma.com/design/LzmYiOiGaachwI01ZMtpQb/TG2?node-id=0-1&t=DulAmVPFRtYnTejZ-1
 
 # Mecânico
 ## Tela 1 - Mecânico: Opções de operação
+Esta é a tela inicial que será exibida ao Mecânico que acessar o sistema.
 ![image](https://github.com/user-attachments/assets/0a3dc35e-51d9-400d-a8c0-1d189e1c9ca7)
+
 ## Tela 2 - Mecânico: Adicionar serviço
-Nesta tela o Mecânico terá acesso a lista de veículos a serem reparados, exibindo as características do veículo, informações do dono e os serviços a serem realizados, a cada serviço realizado, ele pode remover da lista ao pressionar o botão concluir.
+Nesta tela é exibido um formulário que o Mecânico deverá preencher as informações e serviços a serem realizados para montagem do futuro orçamento.
 ![image](https://github.com/user-attachments/assets/bc53936e-6774-4279-9d74-f82ca181ce90)
+
 ## Tela 3 - Mecânico: Serviços pendentes naquela data.
+Nesta tela o Mecânico terá acesso a lista de veículos a serem reparados, exibindo as características do veículo, informações do dono e os serviços a serem realizados, a cada serviço realizado, ele pode remover da lista ao pressionar o botão concluir.
 ![image](https://github.com/user-attachments/assets/2b0a0c6f-ce3b-41af-9967-497f4182965c)
 
 # Gerente
 ## Tela 1 - Gerente: Opções de operação
+Esta é a tela inicial que será exibida ao Gerente.
 ![image](https://github.com/user-attachments/assets/1527c15b-9cd8-43b2-85ea-3fc54194f5ba)
+
 ## Tela 2 - Gerente: Agenda de serviços
+Nesta tela o Gerente terá o poder de modificar a data e horário dos serviços de cada um dos Mecânicos da oficina e visualizar as informações de cada serviço.
 ![image](https://github.com/user-attachments/assets/0f713ebf-6ca4-40a1-851f-bfd861a1b286)
-## Tela 3 - Gerente: Estoque de produtos e carros
+
+## Tela 3 - Gerente: Estoque de Peças
+Nesta tela o Gerente terá a visão geral dos itens armazenados em seu estoque, essa tela também apresenta uma ferramenta de filtros para oferecer uma melhor pesquisa.
 ![image](https://github.com/user-attachments/assets/dc6b6405-9d0e-406b-b69e-dab34a56572c)
 
 
-https://www.figma.com/design/LzmYiOiGaachwI01ZMtpQb/TG2?node-id=0-1&t=DulAmVPFRtYnTejZ-1
+
 
