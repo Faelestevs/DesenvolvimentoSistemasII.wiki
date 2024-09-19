@@ -72,3 +72,6 @@ Este repositório abrange todos os requisitos levantados com base nas histórias
 #### Prioridade Alta:
 
 - O sistema deve possuir uma guia, FAQ ou documentação de dúvidas para que novos operadores tenham orientação.
+
+![image](https://github.com/user-attachments/assets/bd2b5078-a3b4-4236-985f-1b6e61988f98)
+
