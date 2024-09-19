@@ -40,10 +40,9 @@ Este repositório abrange todos os requisitos levantados com base nas histórias
 
 - **Autenticação de Usuário:** Implementar um sistema de login seguro que permita o controle de acesso baseado em funções. Usuários, como operadores, administradores e gerentes, podem ter permissões diferentes dentro do sistema.
 - **Auditoria e Logs de Sistema:** Registrar todas as ações feitas no sistema, como operações de pagamento, geração de QRCodes e trocas de formas de pagamento, para auditoria futura e análise de segurança.
-- Cargos de maior nível necessitam de autenticação de dois fatores, pois gerenciamento do sistema exige nível maior.
 - Caso o sistema tenha alguma atividade não autorizada, deve notificar o usuário ou gestor sobre a tentativa não permitida (Exemplo: saque ou estorno não autorizado).
 - Caso operador seja desligado, é necessário excluir seu login do sistema.
-- O sistema necessita de diferentes níveis de acesso dependendo do cargo do usuário.
+- Cargos de maior nível necessitam de autenticação de dois fatores, pois gerenciamento do sistema exige nível maior.
 
 ## Não Funcional
 
@@ -66,6 +65,12 @@ Este repositório abrange todos os requisitos levantados com base nas histórias
 #### Prioridade Média:
 
 - O cálculo dos serviços na tela de pagamento deve ser exibido imediatamente no campo valor total.
+
+### Segurança
+
+#### Prioridade Alta:
+
+- O sistema necessita de diferentes níveis de acesso dependendo do cargo do usuário.
 
 ### Facilidade de Adaptação
 
