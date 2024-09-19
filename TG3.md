@@ -81,8 +81,3 @@ Este repositório abrange todos os requisitos levantados com base nas histórias
 ## Regras de Negócio
 
 ![image](https://github.com/user-attachments/assets/bd2b5078-a3b4-4236-985f-1b6e61988f98)
-
-## Documento em PDF
-
-[Doc DSII.pdf](https://github.com/user-attachments/files/17052087/Doc.DSII.pdf)
-
