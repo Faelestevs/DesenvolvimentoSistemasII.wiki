@@ -1,0 +1,1 @@
+# Diagrama de Sequência seguindo os padrões GRASP
