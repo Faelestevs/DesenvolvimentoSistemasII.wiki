@@ -1,6 +1,6 @@
 # Diagrama de Sequência seguindo os princípios GRASP
 
-![SDpagamentoGRASP - SDPagamentoGRASP](https://github.com/user-attachments/assets/743ea098-e793-4659-9b30-a6f39e892286)
+![SDpagamentoGRASP - SDPagamentoGRASP (1)](https://github.com/user-attachments/assets/f0d4037d-3de9-442c-b8ff-dd3fe9cecb86)
 
 ## 1 - Criador
 
